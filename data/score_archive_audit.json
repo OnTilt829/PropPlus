@@ -1,24 +1,16 @@
 {
-  "generated_at": "2026-11-28T19:14:41.944891+00:00",
+  "generated_at": "2026-11-29T19:38:20.474582+00:00",
   "grace_hours": 36,
   "sports": {
     "cfb": {
       "sport": "cfb",
       "file": "data/cfb_projections.csv",
-      "rows": 374,
+      "rows": 379,
       "status_counts": {
-        "FINAL": 304,
-        "SCHEDULED": 70
+        "FINAL": 367,
+        "SCHEDULED": 12
       },
-      "issues": {
-        "stale_scheduled_games": {
-          "count": 2,
-          "examples": [
-            "line 292: Florida Atlantic Owls at East Carolina Pirates (2026-11-27T05:00Z)",
-            "line 293: Tulane Green Wave at South Florida Bulls (2026-11-27T05:00Z)"
-          ]
-        }
-      }
+      "issues": {}
     },
     "nfl": {
       "sport": "nfl",
