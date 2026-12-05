@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:18:52.081696+00:00",
+  "generated_at": "2026-12-05T03:13:16.104380+00:00",
   "grace_hours": 36,
   "sports": {
     "cfb": {
@@ -7,18 +7,18 @@
       "file": "data/cfb_projections.csv",
       "rows": 380,
       "status_counts": {
-        "FINAL": 367,
-        "SCHEDULED": 13
+        "FINAL": 369,
+        "SCHEDULED": 11
       },
       "issues": {}
     },
     "nfl": {
       "sport": "nfl",
       "file": "data/nfl_game_scores.csv",
-      "rows": 109,
+      "rows": 121,
       "status_counts": {
         "FINAL": 78,
-        "SCHEDULED": 31
+        "SCHEDULED": 43
       },
       "issues": {
         "duplicate_games": {
