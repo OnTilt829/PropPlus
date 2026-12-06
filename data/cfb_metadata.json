@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "completed_games_with_verified_plays": 897,
+  "completed_games_with_verified_plays": 900,
   "excluded_games_missing_plays": 0,
   "upcoming_projected_games": 380,
   "method": "Blend offensive points/play and opposing defensive points allowed/play; multiply by offensive plays/game",
   "source": "ESPN public college football scoreboard and game summary",
-  "generated_at": "2026-12-05T22:46:36.771289+00:00"
+  "generated_at": "2026-12-06T19:34:36.337164+00:00"
 }
