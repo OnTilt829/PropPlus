@@ -9,9 +9,9 @@ nba,1,Atlanta Hawks,,Luguentz Dort,Out,out,2026-12-07T16:08Z,https://site.api.es
 nba,1,Atlanta Hawks,,Mouhamed Gueye,Out,out,2026-11-13T00:06Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,17,Brooklyn Nets,,Moritz Wagner,Out,out,2026-12-06T20:36Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,17,Brooklyn Nets,,Nolan Traore,Out,out,2026-11-23T15:22Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,30,Charlotte Hornets,,Kon Knueppel,Out,out,2026-11-08T22:31Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,30,Charlotte Hornets,,Kon Knueppel,Out,out,2026-12-08T20:35Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,4,Chicago Bulls,,Caleb Wilson,Out,out,2026-11-12T21:35Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,4,Chicago Bulls,,Josh Giddey,Out,out,2026-12-07T23:30Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,4,Chicago Bulls,,Josh Giddey,Day-To-Day,day-to-day,2026-12-08T06:48Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,4,Chicago Bulls,,Norman Powell,Out,out,2026-12-07T17:36Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,5,Cleveland Cavaliers,,Evan Mobley,Out,out,2026-11-30T18:11Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,5,Cleveland Cavaliers,,Meleek Thomas,Day-To-Day,day-to-day,2026-12-07T03:09Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
@@ -22,14 +22,14 @@ nba,6,Dallas Mavericks,,Dereck Lively II,Out,out,2026-12-07T15:11Z,https://site.
 nba,6,Dallas Mavericks,,Marcus Sasser,Day-To-Day,day-to-day,2026-12-06T19:01Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,6,Dallas Mavericks,,Sergio de Larrea,Out,out,2026-11-26T23:59Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,6,Dallas Mavericks,,Tarik Biberovic,Out,out,2026-12-01T23:22Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,7,Denver Nuggets,,Jamal Murray,Day-To-Day,day-to-day,2026-12-07T19:30Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,7,Denver Nuggets,,Jamal Murray,Day-To-Day,day-to-day,2026-12-08T19:45Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,7,Denver Nuggets,,Spencer Jones,Out,out,2026-12-02T22:45Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,8,Detroit Pistons,,Cade Cunningham,Out,out,2026-12-04T22:19Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,8,Detroit Pistons,,Jalen Duren,Out,out,2026-12-02T20:03Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,8,Detroit Pistons,,Javonte Green,Day-To-Day,day-to-day,2026-12-06T14:59Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,8,Detroit Pistons,,Paul Reed,Day-To-Day,day-to-day,2026-12-06T04:12Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,8,Detroit Pistons,,Taurean Prince,Out,out,2026-11-24T18:33Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,9,Golden State Warriors,,Gary Payton II,Out,out,2026-12-07T14:59Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,9,Golden State Warriors,,Gary Payton II,Day-To-Day,day-to-day,2026-12-08T15:41Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,9,Golden State Warriors,,Jimmy Butler III,Out,out,2026-10-16T16:11Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,9,Golden State Warriors,,Kristaps Porzingis,Out,out,2026-11-06T21:26Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,9,Golden State Warriors,,Moses Moody,Out,out,2026-10-16T16:14Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
@@ -39,26 +39,29 @@ nba,11,Indiana Pacers,,Quenton Jackson,Out,out,2026-12-04T18:42Z,https://site.ap
 nba,12,LA Clippers,,Bradley Beal,Out,out,2026-10-15T01:03Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,12,LA Clippers,,Jordan Miller,Out,out,2026-08-26T20:04Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,12,LA Clippers,,Yanic Konan Niederhauser,Out,out,2026-12-04T20:51Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,13,Los Angeles Lakers,,Austin Reaves,Day-To-Day,day-to-day,2026-12-08T20:43Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,13,Los Angeles Lakers,,Luka Doncic,Day-To-Day,day-to-day,2026-12-08T20:48Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,Cameron Boozer,Out,out,2026-11-23T23:07Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,Cedric Coward,Day-To-Day,day-to-day,2026-12-07T23:14Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,GG Jackson,Out,out,2026-11-17T23:18Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,Jerami Grant,Out,out,2026-12-07T23:09Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,Richie Saunders,Out,out,2026-11-07T17:24Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,29,Memphis Grizzlies,,Scotty Pippen Jr.,Out,out,2026-12-07T23:08Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,29,Memphis Grizzlies,,Ty Jerome,Day-To-Day,day-to-day,2026-12-07T23:07Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,14,Miami Heat,,Giannis Antetokounmpo,Out,out,2026-12-07T23:03Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,29,Memphis Grizzlies,,Ty Jerome,Out,out,2026-12-08T17:55Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,14,Miami Heat,,Giannis Antetokounmpo,Day-To-Day,day-to-day,2026-12-08T02:33Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,14,Miami Heat,,Klay Thompson,Day-To-Day,day-to-day,2026-12-08T02:21Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,15,Milwaukee Bucks,,Myles Turner,Out,out,2026-11-30T19:18Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,16,Minnesota Timberwolves,,Anthony Edwards,Out,out,2026-10-29T18:33Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,16,Minnesota Timberwolves,,Donte DiVincenzo,Out,out,2026-12-07T20:00Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,16,Minnesota Timberwolves,,Jaden McDaniels,Day-To-Day,day-to-day,2026-12-07T03:11Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,16,Minnesota Timberwolves,,Jaylen Clark,Out,out,2026-12-07T19:55Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,16,Minnesota Timberwolves,,LaMelo Ball,Out,out,2026-12-05T22:10Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,3,New Orleans Pelicans,,Bennedict Mathurin,Out,out,2026-12-07T17:38Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,3,New Orleans Pelicans,,Bennedict Mathurin,Day-To-Day,day-to-day,2026-12-08T15:13Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,3,New Orleans Pelicans,,Julian Reese,Day-To-Day,day-to-day,2026-11-25T16:11Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,3,New Orleans Pelicans,,Karlo Matkovic,Out,out,2026-12-07T17:38Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,3,New Orleans Pelicans,,Karlo Matkovic,Day-To-Day,day-to-day,2026-12-08T15:13Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,18,New York Knicks,,Dalton Knecht,Day-To-Day,day-to-day,2026-12-07T16:31Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,18,New York Knicks,,Jordan Clarkson,Out,out,2026-12-05T22:13Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,18,New York Knicks,,OG Anunoby,Day-To-Day,day-to-day,2026-12-07T03:10Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,18,New York Knicks,,OG Anunoby,Day-To-Day,day-to-day,2026-12-08T19:45Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,25,Oklahoma City Thunder,,Cason Wallace,Out,out,2026-10-31T01:16Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,25,Oklahoma City Thunder,,Chet Holmgren,Out,out,2026-10-31T01:02Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,25,Oklahoma City Thunder,,Jalen Williams,Out,out,2026-11-23T18:43Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
@@ -69,9 +72,9 @@ nba,19,Orlando Magic,,Jonathan Isaac,Out,out,2026-12-05T17:14Z,https://site.api.
 nba,19,Orlando Magic,,Noah Penda,Out,out,2026-12-05T17:15Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,19,Orlando Magic,,Paolo Banchero,Out,out,2026-12-04T17:10Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,20,Philadelphia 76ers,,Ariel Hukporti,Out,out,2026-10-06T19:17Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,20,Philadelphia 76ers,,Dean Wade,Out,out,2026-12-07T17:57Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,20,Philadelphia 76ers,,Jaylen Brown,Out,out,2026-12-07T17:56Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,21,Phoenix Suns,,Dejounte Murray,Out,out,2026-12-06T19:12Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,20,Philadelphia 76ers,,Dean Wade,Out,out,2026-12-08T17:50Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,20,Philadelphia 76ers,,Jaylen Brown,Out,out,2026-12-08T17:45Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,21,Phoenix Suns,,Dejounte Murray,Out,out,2026-12-08T21:00Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,21,Phoenix Suns,,Mark Williams,Out,out,2026-09-11T16:03Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,22,Portland Trail Blazers,,Damian Lillard,Out,out,2026-12-05T01:06Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,22,Portland Trail Blazers,,Jrue Holiday,Day-To-Day,day-to-day,2026-12-06T15:16Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
@@ -81,13 +84,14 @@ nba,22,Portland Trail Blazers,,Yang Hansen,Out,out,2026-12-05T01:11Z,https://sit
 nba,23,Sacramento Kings,,Ben Simmons,Out,out,2026-10-21T04:22Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,23,Sacramento Kings,,Zach LaVine,Out,out,2026-12-02T22:46Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,24,San Antonio Spurs,,Jayden Quaintance,Out,out,2026-12-03T23:20Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,24,San Antonio Spurs,,Luke Kornet,Out,out,2026-12-08T18:19Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,24,San Antonio Spurs,,Tobias Harris,Out,out,2026-12-07T22:59Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,28,Toronto Raptors,,Kawhi Leonard,Out,out,2026-12-04T20:43Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,28,Toronto Raptors,,RJ Barrett,Out,out,2026-12-07T22:57Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,28,Toronto Raptors,,Trayce Jackson-Davis,Out,out,2026-12-07T15:38Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,26,Utah Jazz,,Jaren Jackson Jr.,Out,out,2026-10-27T19:25Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,26,Utah Jazz,,Jaren Jackson Jr.,Out,out,2026-12-08T19:08Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,26,Utah Jazz,,Josh Green,Out,out,2026-12-05T21:34Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
-nba,26,Utah Jazz,,Lauri Markkanen,Out,out,2026-11-11T18:22Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
+nba,26,Utah Jazz,,Lauri Markkanen,Out,out,2026-12-08T19:12Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,26,Utah Jazz,,Svi Mykhailiuk,Out,out,2026-12-06T00:07Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,27,Washington Wizards,,Deandre Ayton,Day-To-Day,day-to-day,2026-12-07T03:10Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nba,27,Washington Wizards,,Felix Okpara,Suspension,Suspension,2026-11-29T22:24Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
@@ -96,21 +100,21 @@ nba,27,Washington Wizards,,Justin Champagnie,Out,out,2026-10-28T18:38Z,https://s
 nba,27,Washington Wizards,,Tristan Vukcevic,Out,out,2026-12-02T20:48Z,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries
 nfl,22,Arizona Cardinals,,Bam Knight,Out,out,2026-12-07T16:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Budda Baker,Active,active,2026-12-02T02:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Carson Beck,Out,out,2026-12-07T22:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Carson Beck,Out,out,2026-12-08T12:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Chad Ryland,Active,active,2026-12-08T01:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Cody Simon,Out,out,2026-12-07T16:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Eku Leota,Out,out,2026-12-06T19:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Elijah Higgins,Active,active,2026-12-01T05:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Cody Simon,Out,out,2026-12-08T12:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Eku Leota,Out,out,2026-12-08T12:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Elijah Higgins,Active,active,2026-12-08T04:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Evan Hull,Active,active,2026-12-04T23:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Harrison Wallace III,Active,active,2026-12-07T03:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Jeremiyah Love,Injured Reserve,Injured Reserve,2026-12-07T22:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Joey Aguilar,Active,active,2026-12-06T19:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Jon Gaines II,Out,out,2026-12-06T19:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Jon Gaines II,Out,out,2026-12-08T12:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Josh Johnson,Active,active,2026-12-03T16:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Ke'Shawn Williams,Active,active,2026-12-01T21:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Kedon Slovis,Active,active,2026-12-07T02:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Mack Wilson Sr.,Active,active,2026-12-02T03:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,22,Arizona Cardinals,,Max Melton,Out,out,2026-12-06T19:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,22,Arizona Cardinals,,Max Melton,Out,out,2026-12-08T12:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Reggie Virgil,Active,active,2026-12-07T02:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Simi Fehoko,Active,active,2026-12-07T17:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,22,Arizona Cardinals,,Starling Thomas V,Active,active,2026-11-30T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -123,27 +127,27 @@ nfl,1,Atlanta Falcons,,Andy Dalton,Active,active,2026-12-07T18:03Z,https://site.
 nfl,1,Atlanta Falcons,,Austin Hooper,Questionable,questionable,2026-12-06T19:27Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Beaux Collins,Questionable,questionable,2026-12-06T19:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Bijan Robinson,Active,active,2026-12-06T21:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Billy Bowman Jr.,Out,out,2026-12-07T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Billy Bowman Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Cameron Thomas,Active,active,2026-12-06T16:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Cameron Williams,Active,active,2026-12-07T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Chris Blair,Active,active,2026-12-08T15:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Darren Hall,Active,active,2026-12-07T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,DeMarcco Hellams,Active,active,2026-12-06T17:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Divine Deablo,Injured Reserve,Injured Reserve,2026-12-06T01:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Drake London,Active,active,2026-12-06T21:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Jack Strand,Active,active,2026-12-06T17:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Jahan Dotson,Out,out,2026-12-07T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Jahan Dotson,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Jake Moody,Active,active,2026-12-08T02:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Jam Miller,Active,active,2026-12-06T01:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,James Pearce Jr.,Active,active,2026-12-04T19:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Jammie Robinson,Active,active,2026-12-01T19:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Kendal Daniels,Active,active,2026-12-04T19:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Khalil Herbert,Active,active,2026-12-02T02:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Kyle Pitts Sr.,Active,active,2026-12-06T22:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Matthew Bergeron,Active,active,2026-12-06T17:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Michael Penix Jr.,Out,out,2026-12-07T17:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Mike Ford Jr.,Active,active,2026-12-03T03:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Olamide Zaccheaus,Active,active,2026-12-08T15:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Robert Longerbeam,Active,active,2026-12-07T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,1,Atlanta Falcons,,Sydney Brown,Questionable,questionable,2026-12-06T19:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,1,Atlanta Falcons,,Zachariah Branch,Active,active,2026-12-06T16:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,1,Atlanta Falcons,,Zachariah Branch,Active,active,2026-12-08T03:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Adam Randall,Active,active,2026-11-30T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Aeneas Peebles,Active,active,2026-11-30T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Chandler Rivers,Active,active,2026-11-30T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -153,7 +157,7 @@ nfl,33,Baltimore Ravens,,Elijah Sarratt,Active,active,2026-11-29T17:00Z,https://
 nfl,33,Baltimore Ravens,,Ethan Burke,Active,active,2026-12-01T18:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Ja'Kobi Lane,Active,active,2026-12-01T02:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Jacoby Brissett,Active,active,2026-11-30T00:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,33,Baltimore Ravens,,Jaylinn Hawkins,Out,out,2026-12-01T12:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,33,Baltimore Ravens,,Jaylinn Hawkins,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Josh Cuevas,Active,active,2026-12-01T02:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Justice Hill,Active,active,2026-11-30T00:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Lamar Jackson,Injured Reserve,Injured Reserve,2026-11-30T20:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -161,8 +165,8 @@ nfl,33,Baltimore Ravens,,Mark Andrews,Active,active,2026-11-30T04:13Z,https://si
 nfl,33,Baltimore Ravens,,Marlon Humphrey,Active,active,2026-11-29T17:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Matt Hibner,Active,active,2026-12-01T02:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Mike Green,Active,active,2026-12-01T17:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,33,Baltimore Ravens,,Nnamdi Madubuike,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,33,Baltimore Ravens,,Olaivavega Ioane,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,33,Baltimore Ravens,,Nnamdi Madubuike,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,33,Baltimore Ravens,,Olaivavega Ioane,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Rashod Bateman,Active,active,2026-12-01T02:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Riley Patterson,Active,active,2026-12-01T01:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,33,Baltimore Ravens,,Roquan Smith,Active,active,2026-12-01T18:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -173,8 +177,9 @@ nfl,2,Buffalo Bills,,Amani Hooker,Active,active,2026-11-29T18:12Z,https://site.a
 nfl,2,Buffalo Bills,,Christian Benford,Active,active,2026-12-06T20:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,DJ Moore,Active,active,2026-12-07T01:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Dalton Kincaid,Active,active,2026-12-07T01:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,Dawson Knox,Active,active,2026-11-27T15:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Dawson Knox,Active,active,2026-12-08T02:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Dorian Williams,Active,active,2026-11-26T23:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Greg Dortch,Active,active,2026-12-08T16:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Greg Gaines,Active,active,2026-11-30T16:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Greg Rousseau,Questionable,questionable,2026-12-07T21:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Jalon Kilgore,Active,active,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -186,17 +191,17 @@ nfl,2,Buffalo Bills,,Keleki Latu,Active,active,2026-11-28T05:09Z,https://site.ap
 nfl,2,Buffalo Bills,,Keon Coleman,Active,active,2026-12-07T01:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Khalil Shakir,Active,active,2026-12-07T00:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Mike Danna,Active,active,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,O'Cyrus Torrence,Active,active,2026-11-26T23:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,Ray Davis,Active,active,2026-11-27T23:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Ray Davis,Active,active,2026-12-08T02:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Skyler Bell,Active,active,2026-11-30T16:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,T.J. Sanders,Out,out,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,T.J. Sanders,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,2,Buffalo Bills,,Terrel Bernard,Questionable,questionable,2026-12-06T23:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,Ty Johnson,Active,active,2026-11-27T22:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,Tyler Bass,Active,active,2026-11-28T01:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,2,Buffalo Bills,,Tyrell Shavers,Active,active,2026-11-28T05:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Ty Johnson,Active,active,2026-12-08T02:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Tyler Bass,Active,active,2026-12-08T02:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,2,Buffalo Bills,,Tyrell Shavers,Active,active,2026-12-08T02:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Aaron Hall,Active,active,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Bobby Okereke,Active,active,2026-12-06T20:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Bryce Young,Active,active,2026-12-07T01:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,29,Carolina Panthers,,Brycen Tremayne,Active,active,2026-12-08T16:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Chuba Hubbard,Active,active,2026-12-07T01:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Darren Waller,Active,active,2026-12-07T03:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Feleipe Franks,Active,active,2026-12-06T20:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -204,14 +209,13 @@ nfl,29,Carolina Panthers,,Haynes King,Active,active,2026-12-06T20:11Z,https://si
 nfl,29,Carolina Panthers,,Ja'Tavion Sanders,Active,active,2026-12-06T20:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Jaelan Phillips,Active,active,2026-12-04T17:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Jalen Coker,Active,active,2026-12-07T03:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,29,Carolina Panthers,,Jaycee Horn,Injured Reserve,Injured Reserve,2026-12-01T20:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,John Metchie III,Active,active,2026-12-02T01:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Jonathon Brooks,Active,active,2026-12-07T02:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,29,Carolina Panthers,,Mitchell Evans,Active,active,2026-12-02T01:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,29,Carolina Panthers,,Mitchell Evans,Active,active,2026-12-08T04:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Monroe Freeling,Active,active,2026-12-06T20:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Patrick Jones II,Active,active,2026-12-03T20:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Rasheed Walker,Active,active,2026-12-06T20:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,29,Carolina Panthers,,Ryan Fitzgerald,Active,active,2026-12-02T01:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,29,Carolina Panthers,,Ryan Fitzgerald,Active,active,2026-12-08T02:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Sam Hecht,Active,active,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,TeRah Edwards,Active,active,2026-12-07T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,29,Carolina Panthers,,Tetairoa McMillan,Active,active,2026-12-07T01:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -231,18 +235,18 @@ nfl,3,Chicago Bears,,Devin Bush,Active,active,2026-11-30T02:29Z,https://site.api
 nfl,3,Chicago Bears,,Dillon Thieneman,Active,active,2026-11-30T02:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Elijah Hicks,Active,active,2026-12-05T02:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Hayden Large,Injured Reserve,Injured Reserve,2026-12-06T00:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,3,Chicago Bears,,Jahdae Walker,Active,active,2026-12-08T16:27Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Jayden Loving,Active,active,2026-12-07T16:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Jordan McFadden,Active,active,2026-12-07T16:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Josh Blackwell,Questionable,questionable,2026-12-08T00:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Keyshaun Elliott,Active,active,2026-12-07T16:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Kyle Monangai,Active,active,2026-12-06T23:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,3,Chicago Bears,,Kyler Gordon,Out,out,2026-12-06T17:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,3,Chicago Bears,,Kyler Gordon,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Luther Burden III,Active,active,2026-12-07T01:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Rome Odunze,Active,active,2026-12-06T22:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Roschon Johnson,Active,active,2026-12-03T00:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Salvon Ahmed,Active,active,2026-12-03T02:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Sam Roush,Active,active,2026-12-07T04:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,3,Chicago Bears,,Stephen Carlson,Active,active,2026-11-27T01:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,3,Chicago Bears,,Zavion Thomas,Active,active,2026-12-06T23:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Andrei Iosivas,Active,active,2026-12-07T01:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,B.J. Hill,Active,active,2026-12-04T20:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -251,42 +255,41 @@ nfl,4,Cincinnati Bengals,,Brian Parker II,Active,active,2026-12-07T16:12Z,https:
 nfl,4,Cincinnati Bengals,,Bryan Cook,Active,active,2026-12-02T03:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Cam Grandy,Active,active,2026-11-24T12:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Chase Brown,Active,active,2026-12-06T23:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Colbie Young,Active,active,2026-12-01T02:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Colbie Young,Active,active,2026-12-08T03:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Connor Lew,Active,active,2026-12-07T16:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Dalton Risner,Active,active,2026-12-03T03:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Demetrius Knight Jr.,Out,out,2026-12-07T16:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Dohnte Meyers,Active,active,2026-12-01T02:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Demetrius Knight Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Dohnte Meyers,Active,active,2026-12-08T03:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Drew Sample,Active,active,2026-12-01T03:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Evan McPherson,Active,active,2026-12-01T02:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Evan McPherson,Active,active,2026-12-08T01:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Ja'Marr Chase,Active,active,2026-12-06T21:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Jack Endries,Active,active,2026-12-01T03:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Jack Endries,Active,active,2026-12-08T03:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Jalen Davis,Active,active,2026-12-07T16:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Joe Burrow,Active,active,2026-12-06T22:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Kyle Dugger,Active,active,2026-11-26T03:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Landon Robinson,Active,active,2026-12-07T16:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Mike Gesicki,Active,active,2026-12-07T00:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Mitchell Tinsley,Active,active,2026-12-08T16:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Myles Hinton,Active,active,2026-11-30T16:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,4,Cincinnati Bengals,,Samaje Perine,Active,active,2026-12-07T00:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Swayze Bozeman,Active,active,2026-11-24T00:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,4,Cincinnati Bengals,,Tee Higgins,Out,out,2026-12-07T20:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,4,Cincinnati Bengals,,Tee Higgins,Questionable,questionable,2026-12-07T20:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Andre Szmyt,Active,active,2026-12-08T01:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Austin Barber,Active,active,2026-12-04T23:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Carsen Ryan,Active,active,2026-12-05T19:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,5,Cleveland Browns,,Carson Schwesinger,Out,out,2026-12-06T23:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,5,Cleveland Browns,,Carson Schwesinger,Injured Reserve,Injured Reserve,2026-12-08T19:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Denzel Boston,Active,active,2026-12-07T01:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,5,Cleveland Browns,,Derek Barnett,Out,out,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,5,Cleveland Browns,,Derek Barnett,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Deshaun Watson,Injured Reserve,Injured Reserve,2026-12-06T15:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,5,Cleveland Browns,,Dillon Bell,Active,active,2026-12-01T20:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Dylan Sampson,Active,active,2026-12-06T23:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Easton Mascarenas-Arnold,Active,active,2026-12-07T22:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Elgton Jenkins,Active,active,2026-12-04T23:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Grant Delpit,Active,active,2026-12-03T21:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Harold Fannin Jr.,Active,active,2026-12-07T01:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,5,Cleveland Browns,,Isaiah Bond,Active,active,2026-12-08T16:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Jerry Jeudy,Active,active,2026-12-06T23:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Justin Jefferson,Active,active,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,KC Concepcion,Active,active,2026-12-06T23:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,5,Cleveland Browns,,Malachi Corley,Out,out,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,5,Cleveland Browns,,Maliek Collins,Active,active,2026-12-01T16:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,5,Cleveland Browns,,Malachi Corley,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Mason Graham,Active,active,2026-12-05T01:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Noah Igbinoghene,Active,active,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Parker Brailsford,Active,active,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -294,70 +297,70 @@ nfl,5,Cleveland Browns,,Quinshon Judkins,Active,active,2026-12-07T00:07Z,https:/
 nfl,5,Cleveland Browns,,Shedeur Sanders,Active,active,2026-12-06T23:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Taylen Green,Active,active,2026-12-07T16:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,5,Cleveland Browns,,Toriano Pride Jr.,Questionable,questionable,2026-12-06T21:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Brandon Aubrey,Active,active,2026-11-27T02:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Brevyn Spann-Ford,Active,active,2026-11-27T02:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Caleb Downs,Active,active,2026-11-29T18:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,5,Cleveland Browns,,Zaire Mitchell-Paden,Active,active,2026-12-08T20:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Brandon Aubrey,Active,active,2026-12-08T05:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Camden Brown,Active,active,2026-12-05T21:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Cobie Durant,Active,active,2026-11-29T18:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Devin Moore,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Elijah Klein,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,George Pickens,Active,active,2026-11-27T02:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,CeeDee Lamb,Active,active,2026-12-08T04:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Dak Prescott,Active,active,2026-12-08T05:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Devin Moore,Active,active,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Elijah Klein,Active,active,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,George Pickens,Active,active,2026-12-08T05:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Hunter Luepke,Active,active,2026-12-01T17:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Jaishawn Barham,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Jake Ferguson,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Jonathan Bullard,Active,active,2026-11-30T16:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Jonathan Mingo,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,KaVontae Turpin,Out,out,2026-12-07T23:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Jaishawn Barham,Active,active,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Jake Ferguson,Out,out,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Javonte Williams,Active,active,2026-12-08T04:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Jonathan Mingo,Out,out,2026-12-08T12:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,KaVontae Turpin,Out,out,2026-12-08T12:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Kendre Miller,Active,active,2026-12-07T21:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,LT Overton,Injured Reserve,Injured Reserve,2026-12-08T01:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Luke Schoonmaker,Active,active,2026-11-28T05:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Malachi Lawrence,Active,active,2026-12-08T00:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Malik Davis,Injured Reserve,Injured Reserve,2026-12-05T00:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Marquez Valdes-Scantling,Active,active,2026-12-07T21:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Otito Ogbonnia,Questionable,questionable,2026-12-08T02:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,P.J. Locke,Active,active,2026-12-06T02:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Quinnen Williams,Active,active,2026-12-06T01:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,6,Dallas Cowboys,,Ryan Flournoy,Active,active,2026-11-28T05:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Ryan Flournoy,Active,active,2026-12-08T05:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,6,Dallas Cowboys,,Sam Howell,Active,active,2026-12-08T17:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,T.J. Bass,Injured Reserve,Injured Reserve,2026-12-08T01:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,6,Dallas Cowboys,,Tyler Booker,Active,active,2026-12-08T00:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Adam Prentice,Active,active,2026-12-01T17:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,7,Denver Broncos,,Adam Trautman,Active,active,2026-11-29T02:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,7,Denver Broncos,,Adam Trautman,Active,active,2026-12-08T03:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Alex Singleton,Active,active,2026-11-29T03:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Bo Nix,Active,active,2026-12-07T02:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Caleb Lohner,Injured Reserve,Injured Reserve,2026-12-05T01:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Courtland Sutton,Active,active,2026-12-07T02:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Dallen Bentley,Active,active,2026-12-07T16:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,7,Denver Broncos,,Evan Engram,Active,active,2026-11-28T21:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,7,Denver Broncos,,Evan Engram,Active,active,2026-12-08T03:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Gavin Ortega,Active,active,2026-11-30T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Ja'Quan McMillian,Active,active,2026-12-03T19:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,7,Denver Broncos,,Jarrett Stidham,Active,active,2026-12-08T17:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Jaylen Waddle,Active,active,2026-12-07T03:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Jonah Coleman,Active,active,2026-12-07T01:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Kage Casey,Active,active,2026-12-07T16:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Lil'Jordan Humphrey,Active,active,2026-12-07T16:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,7,Denver Broncos,,Marvin Mims Jr.,Active,active,2026-11-29T02:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,7,Denver Broncos,,Marvin Mims Jr.,Active,active,2026-12-08T03:14Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Nate Adkins,Active,active,2026-12-06T21:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Pat Bryant,Active,active,2026-12-07T02:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,RJ Harvey,Active,active,2026-12-07T03:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,7,Denver Broncos,,Sai'vion Jones,Injured Reserve,Injured Reserve,2026-11-27T02:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Sam Ehlinger,Active,active,2026-12-06T19:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Talanoa Hufanga,Active,active,2026-11-29T04:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Taylor Rapp,Active,active,2026-12-07T16:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,7,Denver Broncos,,Troy Franklin,Active,active,2026-11-29T02:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,7,Denver Broncos,,Troy Franklin,Active,active,2026-12-08T03:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Tyler Badie,Active,active,2026-11-29T02:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,7,Denver Broncos,,Wil Lutz,Active,active,2026-12-08T01:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Amon-Ra St. Brown,Active,active,2026-12-06T21:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Brian Branch,Active,active,2026-12-06T16:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Brock Wright,Active,active,2026-11-28T04:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Chuck Clark,Active,active,2026-12-03T00:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,DJ Wonnum,Active,active,2026-12-06T17:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Derrick Moore,Out,out,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,DeAndre Carter,Active,active,2026-12-08T17:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,Derrick Moore,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Devin White,Active,active,2026-12-03T00:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Ennis Rakestraw Jr.,Out,out,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,Ennis Rakestraw Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Isaac TeSlaa,Active,active,2026-12-06T23:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Isiah Pacheco,Injured Reserve,Injured Reserve,2026-12-05T21:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,Isiah Pacheco,Injured Reserve,Injured Reserve,2026-12-08T13:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Jack Campbell,Injured Reserve,Injured Reserve,2026-12-01T00:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Jacob Saylors,Active,active,2026-11-28T04:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Jahmyr Gibbs,Questionable,questionable,2026-12-07T18:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,8,Detroit Lions,,Jake Bates,Active,active,2026-11-27T01:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,Jake Bates,Active,active,2026-12-08T01:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Jameson Williams,Active,active,2026-12-06T22:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Jared Goff,Active,active,2026-12-06T22:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Keith Abney II,Active,active,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -367,12 +370,13 @@ nfl,8,Detroit Lions,,Penei Sewell,Out,out,2026-12-07T19:25Z,https://site.api.esp
 nfl,8,Detroit Lions,,Sam LaPorta,Active,active,2026-12-06T22:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Sione Vaki,Active,active,2026-12-07T01:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Tate Ratledge,Active,active,2026-12-06T17:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,8,Detroit Lions,,Tay Martin,Active,active,2026-12-08T17:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Tyler Conklin,Active,active,2026-11-28T04:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,8,Detroit Lions,,Tyrus Wheat,Active,active,2026-11-30T16:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Aaron Banks,Questionable,questionable,2026-12-06T20:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,9,Green Bay Packers,,Barryn Sorrell,Active,active,2026-12-03T03:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Benjamin St-Juste,Active,active,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Bo Melton,Active,active,2026-12-06T23:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,9,Green Bay Packers,,Chris Brooks,Active,active,2026-12-08T04:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Chris McClellan,Active,active,2026-12-04T22:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Christian Watson,Active,active,2026-12-07T00:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Donovan Jennings,Active,active,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -384,35 +388,35 @@ nfl,9,Green Bay Packers,,Jordon Riley,Active,active,2026-12-07T16:19Z,https://si
 nfl,9,Green Bay Packers,,Josh Jacobs,Active,active,2026-12-07T01:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Kaleb Johnson,Active,active,2026-12-07T17:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Keisean Nixon,Active,active,2026-12-06T17:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,9,Green Bay Packers,,Kevin Zeitler,Out,out,2026-12-06T17:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,9,Green Bay Packers,,Kevin Zeitler,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Lukas Van Ness,Active,active,2026-12-06T17:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,MarShawn Lloyd,Active,active,2026-12-06T17:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Matthew Golden,Active,active,2026-12-07T01:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,9,Green Bay Packers,,Mekhi Becton,Active,active,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Micah Parsons,Active,active,2026-12-05T01:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,9,Green Bay Packers,,Savion Williams,Active,active,2026-12-08T04:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Sean Rhyan,Active,active,2026-12-06T19:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Trey Smack,Active,active,2026-12-08T00:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Tucker Kraft,Active,active,2026-12-07T01:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,9,Green Bay Packers,,Zaire Franklin,Active,active,2026-12-06T17:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Aireontae Ersery,Questionable,questionable,2026-12-07T03:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Aireontae Ersery,Questionable,questionable,2026-12-08T19:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Blake Fisher,Active,active,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Braden Smith,Active,active,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Brevin Jordan,Active,active,2026-12-05T01:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,C.J. Stroud,Active,active,2026-12-07T04:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Chad Muma,Active,active,2026-12-05T19:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Dalton Schultz,Active,active,2026-12-07T18:27Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Danielle Hunter,Out,out,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Danielle Hunter,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,David Montgomery,Active,active,2026-12-07T04:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Ed Ingram,Active,active,2026-12-04T01:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Jake Hansen,Out,out,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Emari Demercado,Active,active,2026-12-08T21:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Jake Hansen,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Jake Hummel,Injured Reserve,Injured Reserve,2026-12-05T19:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Kayshon Boutte,Out,out,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Kenneth Murray Jr.,Active,active,2026-12-03T02:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Ka'imi Fairbairn,Active,active,2026-12-08T01:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Kayshon Boutte,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Keylan Rutledge,Active,active,2026-12-04T01:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Marlin Klein,Active,active,2026-12-07T18:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Marvin Harrison Jr.,Active,active,2026-12-07T04:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Nico Collins,Active,active,2026-12-07T04:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,34,Houston Texans,,Nikko Remigio,Out,out,2026-12-07T16:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,34,Houston Texans,,Nikko Remigio,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Tank Dell,Active,active,2026-12-07T01:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Wade Woodaz,Active,active,2026-12-05T02:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,34,Houston Texans,,Will Anderson Jr.,Active,active,2026-12-05T01:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -429,46 +433,46 @@ nfl,11,Indianapolis Colts,,Bryce Boettcher,Active,active,2026-12-02T03:32Z,https
 nfl,11,Indianapolis Colts,,Caden Curry,Injured Reserve,Injured Reserve,2026-11-26T02:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Cam Taylor-Britt,Active,active,2026-11-29T16:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Carl Lawson,Active,active,2026-11-25T01:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,11,Indianapolis Colts,,Charvarius Ward,Out,out,2026-12-01T12:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,11,Indianapolis Colts,,Charvarius Ward,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,DJ Giddens,Active,active,2026-12-01T03:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Deion Burks,Active,active,2026-12-01T04:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Drew Ogletree,Active,active,2026-11-29T16:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,11,Indianapolis Colts,,Jalen Travis,Out,out,2026-12-01T12:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,11,Indianapolis Colts,,Jerry Tillery,Out,out,2026-12-01T12:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,11,Indianapolis Colts,,Jalen Travis,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,11,Indianapolis Colts,,Jerry Tillery,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Jonathan Taylor,Active,active,2026-11-29T23:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Laquon Treadwell,Active,active,2026-12-01T02:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Pharaoh Brown,Active,active,2026-11-23T17:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Sauce Gardner,Active,active,2026-11-26T00:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,11,Indianapolis Colts,,Seth McGowan,Out,out,2026-12-01T12:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,11,Indianapolis Colts,,Seth McGowan,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Shane Buechele,Active,active,2026-11-29T16:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Spencer Shrader,Active,active,2026-12-01T01:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,11,Indianapolis Colts,,Tyler Warren,Active,active,2026-11-30T00:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,11,Indianapolis Colts,,Will Mallory,Out,out,2026-12-01T12:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,11,Indianapolis Colts,,Will Mallory,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Albert Regis,Active,active,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Ameer Abdullah,Active,active,2026-12-07T01:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Bhayshul Tuten,Out,out,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Brenton Strange,Out,out,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Bhayshul Tuten,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Brenton Strange,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Brian Thomas Jr.,Active,active,2026-12-06T23:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Caleb Ransaw,Questionable,questionable,2026-12-06T20:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Cam Little,Active,active,2026-12-08T02:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Chris Rodriguez Jr.,Active,active,2026-12-07T01:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Cole Van Lanen,Questionable,questionable,2026-12-06T20:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Dennis Gardeck,Active,active,2026-12-03T21:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,J.K. Dobbins,Active,active,2026-12-07T15:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Jakobi Meyers,Active,active,2026-12-07T01:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Jalen Huskey,Active,active,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Jalen McLeod,Questionable,questionable,2026-12-06T20:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Jarrian Jones,Injured Reserve,Injured Reserve,2026-12-05T02:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Jessie Bates III,Active,active,2026-12-05T15:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Josh Cameron,Active,active,2026-12-07T04:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Kaevon Merriweather,Out,out,2026-12-06T16:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Kaevon Merriweather,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Matt Dickerson,Injured Reserve,Injured Reserve,2026-12-08T01:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Parker Washington,Out,out,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Nate Boerkircher,Active,active,2026-12-08T03:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Parker Washington,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Patrick Mekari,Active,active,2026-12-06T17:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Quintin Morris,Active,active,2026-12-05T00:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Tanner Koziol,Active,active,2026-12-08T03:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Travis Hunter,Active,active,2026-12-07T17:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Trevor Lawrence,Active,active,2026-12-06T23:27Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,30,Jacksonville Jaguars,,Walker Little,Injured Reserve,Injured Reserve,2026-12-05T02:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,30,Jacksonville Jaguars,,Wyatt Milum,Out,out,2026-12-07T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,30,Jacksonville Jaguars,,Wyatt Milum,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Chris Jones,Active,active,2026-12-05T03:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Cyrus Allen,Active,active,2026-12-05T02:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Emmett Johnson,Active,active,2026-12-04T05:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -477,35 +481,35 @@ nfl,12,Kansas City Chiefs,,George Karlaftis,Active,active,2026-12-05T04:00Z,http
 nfl,12,Kansas City Chiefs,,Harrison Butker,Active,active,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Jalen Royals,Injured Reserve,Injured Reserve,2026-12-03T01:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Jaydn Ott,Active,active,2026-12-05T02:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,12,Kansas City Chiefs,,Jaylon Moore,Out,out,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,12,Kansas City Chiefs,,Jaylon Moore,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,John FitzPatrick,Active,active,2026-12-03T02:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Josh Downs,Active,active,2026-12-07T18:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,12,Kansas City Chiefs,,Joshua Ezeudu,Out,out,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,12,Kansas City Chiefs,,Joshua Ezeudu,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Justin Tucker,Active,active,2026-12-07T18:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Kenneth Walker III,Active,active,2026-12-04T04:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Marcus Harris,Active,active,2026-11-30T16:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Noah Gray,Active,active,2026-12-05T02:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,12,Kansas City Chiefs,,Omarr Norman-Lott,Out,out,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,12,Kansas City Chiefs,,Omarr Norman-Lott,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Patrick Mahomes,Active,active,2026-12-04T04:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,12,Kansas City Chiefs,,Peter Woods,Out,out,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,12,Kansas City Chiefs,,Peter Woods,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,R Mason Thomas,Questionable,questionable,2026-12-04T03:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Rashee Rice,Active,active,2026-12-04T04:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Travis Kelce,Active,active,2026-12-04T04:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,12,Kansas City Chiefs,,Trey Smith,Out,out,2026-12-07T16:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,12,Kansas City Chiefs,,Trey Smith,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Tyquan Thornton,Injured Reserve,Injured Reserve,2026-12-07T18:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,12,Kansas City Chiefs,,Xavier Worthy,Active,active,2026-12-05T01:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,13,Las Vegas Raiders,,Adam Butler,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,13,Las Vegas Raiders,,Adam Butler,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Ashton Jeanty,Active,active,2026-11-30T05:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,13,Las Vegas Raiders,,Brock Bowers,Out,out,2026-12-01T12:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,13,Las Vegas Raiders,,Brock Bowers,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Carter Runyon,Active,active,2026-11-29T01:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Connor Heyward,Active,active,2026-12-01T17:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Dalton Johnson,Active,active,2026-11-30T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Dareke Young,Active,active,2026-11-26T01:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,13,Las Vegas Raiders,,Darrell Luter Jr.,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,13,Las Vegas Raiders,,Darrell Luter Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Dont'e Thornton Jr.,Active,active,2026-11-30T16:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Fernando Mendoza,Active,active,2026-11-30T05:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Ian Thomas,Questionable,questionable,2026-11-30T02:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,13,Las Vegas Raiders,,JJ Pegues,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,13,Las Vegas Raiders,,JJ Pegues,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Jack Bech,Active,active,2026-12-01T02:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Jackson Powers-Johnson,Injured Reserve,Injured Reserve,2026-12-01T01:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Jalen Nailor,Active,active,2026-12-01T02:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -517,24 +521,24 @@ nfl,13,Las Vegas Raiders,,Mike Washington Jr.,Active,active,2026-12-01T02:44Z,ht
 nfl,13,Las Vegas Raiders,,Nakobe Dean,Active,active,2026-12-02T03:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Patrick Johnson,Active,active,2026-11-30T00:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Tim Keenan III,Injured Reserve,Injured Reserve,2026-11-29T01:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,13,Las Vegas Raiders,,Tonka Hemingway,Out,out,2026-12-01T12:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,13,Las Vegas Raiders,,Tonka Hemingway,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,13,Las Vegas Raiders,,Tre Tucker,Active,active,2026-12-01T02:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Akheem Mesidor,Active,active,2026-12-05T00:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Brenen Thompson,Injured Reserve,Injured Reserve,2026-12-06T00:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,24,Los Angeles Chargers,,Bud Dupree,Out,out,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,24,Los Angeles Chargers,,Bud Dupree,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Cameron Dicker,Active,active,2026-12-08T00:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Charlie Kolar,Active,active,2026-12-01T02:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,24,Los Angeles Chargers,,Daiyan Henley,Out,out,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,24,Los Angeles Chargers,,Daiyan Henley,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Dalvin Tomlinson,Active,active,2026-12-04T19:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,David Njoku,Active,active,2026-12-07T17:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,24,Los Angeles Chargers,,Derius Davis,Out,out,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,24,Los Angeles Chargers,,Derius Davis,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Jake Browning,Active,active,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Jaleel McLaughlin,Active,active,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Justin Herbert,Active,active,2026-12-06T22:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Keaton Mitchell,Active,active,2026-12-07T16:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,24,Los Angeles Chargers,,Kimani Vidal,Out,out,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,24,Los Angeles Chargers,,Kimani Vidal,Doubtful,doubtful,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Ladd McConkey,Active,active,2026-12-06T22:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,24,Los Angeles Chargers,,Logan Taylor,Out,out,2026-12-07T16:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,24,Los Angeles Chargers,,Logan Taylor,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Omarion Hampton,Active,active,2026-12-06T22:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Oronde Gadsden,Active,active,2026-12-01T02:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,24,Los Angeles Chargers,,Quentin Johnston,Active,active,2026-12-06T23:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -548,11 +552,11 @@ nfl,14,Los Angeles Rams,,Blake Corum,Active,active,2026-12-04T04:29Z,https://sit
 nfl,14,Los Angeles Rams,,Brandon McManus,Active,active,2026-12-05T01:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,CJ Daniels,Active,active,2026-12-05T02:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Colby Parkinson,Active,active,2026-12-05T01:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,14,Los Angeles Rams,,Coleman Shelton,Out,out,2026-12-08T00:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,14,Los Angeles Rams,,Coleman Shelton,Questionable,questionable,2026-12-08T00:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Darryl Peterson III,Active,active,2026-12-07T16:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Davante Adams,Injured Reserve,Injured Reserve,2026-12-07T17:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Desjuan Johnson,Active,active,2026-12-07T16:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,14,Los Angeles Rams,,Ethan Evans,Out,out,2026-12-08T00:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,14,Los Angeles Rams,,Ethan Evans,Injured Reserve,Injured Reserve,2026-12-08T19:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Kam Curl,Active,active,2026-12-02T20:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Kamren Kinchens,Active,active,2026-12-05T03:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Kobie Turner,Active,active,2026-11-29T18:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -570,41 +574,40 @@ nfl,14,Los Angeles Rams,,Ty Simpson,Active,active,2026-12-07T16:31Z,https://site
 nfl,14,Los Angeles Rams,,Tyler Higbee,Active,active,2026-12-04T05:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,14,Los Angeles Rams,,Xavier Smith,Active,active,2026-12-05T02:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Aaron Brewer,Active,active,2026-12-06T19:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Austin Jackson,Out,out,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Bradley Pinion,Out,out,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Austin Jackson,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Bradley Pinion,Injured Reserve,Injured Reserve,2026-12-08T21:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Caleb Douglas,Active,active,2026-12-07T03:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Chris Bell,Active,active,2026-12-07T04:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Chris Johnson,Active,active,2026-12-05T00:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Chris Johnson,Injured Reserve,Injured Reserve,2026-12-08T22:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Christian Haynes,Active,active,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Daniel Carlson,Active,active,2026-12-08T01:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Dante Trader Jr.,Active,active,2026-12-04T21:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Greg Dulcich,Active,active,2026-12-07T17:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Jacob Rodriguez,Active,active,2026-12-05T00:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Jalen Reagor,Active,active,2026-12-03T19:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Jared Wayne,Out,out,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Jared Wayne,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Jason Marshall Jr.,Active,active,2026-12-05T00:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Jaylin Simpson,Active,active,2026-12-04T21:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,JuJu Brents,Out,out,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Jaylen Wright,Active,active,2026-12-08T03:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,JuJu Brents,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Justin Joly,Active,active,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Kaytron Allen,Active,active,2026-12-08T03:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Kevin Coleman Jr.,Active,active,2026-12-08T03:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Kyle McCord,Active,active,2026-12-07T03:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Malik Willis,Injured Reserve,Injured Reserve,2026-12-07T19:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Ollie Gordon II,Questionable,questionable,2026-12-07T19:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Rodney McGraw,Out,out,2026-12-08T01:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Seydou Traore,Out,out,2026-12-07T20:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Rodney McGraw,Injured Reserve,Injured Reserve,2026-12-08T01:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Seydou Traore,Injured Reserve,Injured Reserve,2026-12-08T22:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Trey Moore,Injured Reserve,Injured Reserve,2026-12-07T20:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,15,Miami Dolphins,,Willie Gay Jr.,Out,out,2026-12-07T16:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,15,Miami Dolphins,,Willie Gay Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,15,Miami Dolphins,,Zayne Anderson,Active,active,2026-12-06T19:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Aaron Jones Sr.,Active,active,2026-12-07T01:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,16,Minnesota Vikings,,Andrew Van Ginkel,Questionable,questionable,2026-12-08T00:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,16,Minnesota Vikings,,Ben Yurosek,Active,active,2026-12-01T04:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,16,Minnesota Vikings,,Blake Cashman,Out,out,2026-12-08T00:14Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,16,Minnesota Vikings,,Andrew Van Ginkel,Out,out,2026-12-08T16:09Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,16,Minnesota Vikings,,Blake Cashman,Questionable,questionable,2026-12-08T00:14Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Byron Murphy Jr.,Active,active,2026-12-01T21:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Carson Wentz,Active,active,2026-12-06T20:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Charles Demmings,Questionable,questionable,2026-12-07T23:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Christian Darrisaw,Questionable,questionable,2026-12-07T23:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Gavin Bartholomew,Active,active,2026-12-01T04:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Henry Byrd,Active,active,2026-12-07T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,16,Minnesota Vikings,,Isaiah Rodgers,Out,out,2026-12-07T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,16,Minnesota Vikings,,Isaiah Rodgers,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Ivan Pace Jr.,Active,active,2026-12-01T21:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Jalen Redmond,Active,active,2026-12-03T21:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,James Pierre,Active,active,2026-12-01T20:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -613,19 +616,21 @@ nfl,16,Minnesota Vikings,,Jordan Addison,Questionable,questionable,2026-12-07T23
 nfl,16,Minnesota Vikings,,Jordan Mason,Active,active,2026-12-07T01:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Justin Jefferson,Active,active,2026-12-07T00:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Kirk Cousins,Active,active,2026-12-07T00:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,16,Minnesota Vikings,,Kyler Murray,Active,active,2026-12-08T03:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Max Bredeson,Active,active,2026-12-01T17:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Max Brosmer,Active,active,2026-12-07T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,16,Minnesota Vikings,,Myles Price,Out,out,2026-12-08T00:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,16,Minnesota Vikings,,Myles Price,Questionable,questionable,2026-12-08T00:10Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,T.J. Hockenson,Active,active,2026-12-07T02:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Tai Felton,Active,active,2026-12-07T04:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,16,Minnesota Vikings,,Will Reichard,Active,active,2026-12-08T01:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,A.J. Brown,Injured Reserve,Injured Reserve,2026-12-03T15:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Alijah Vera-Tucker,Active,active,2026-12-06T20:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Andy Borregales,Active,active,2026-12-08T00:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,17,New England Patriots,,Carlton Davis III,Out,out,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,17,New England Patriots,,Carlton Davis III,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Charles Woods,Questionable,questionable,2026-12-07T23:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,17,New England Patriots,,Christian Barmore,Out,out,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,17,New England Patriots,,Christian Elliss,Questionable,questionable,2026-12-07T23:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,17,New England Patriots,,Christian Barmore,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,17,New England Patriots,,Christian Elliss,Questionable,questionable,2026-12-08T02:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,17,New England Patriots,,Corey Kiner,Active,active,2026-12-08T04:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Dametrious Crownover,Active,active,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,DeMario Douglas,Questionable,questionable,2026-12-07T23:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Drake Maye,Out,out,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -635,16 +640,15 @@ nfl,17,New England Patriots,,Jared Wilson,Active,active,2026-12-06T20:00Z,https:
 nfl,17,New England Patriots,,Karon Prunty,Active,active,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Mack Hollins,Active,active,2026-12-07T03:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Marcus Bryant,Active,active,2026-12-07T16:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,17,New England Patriots,,Marcus Jones,Questionable,questionable,2026-12-07T23:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,17,New England Patriots,,Marcus Jones,Questionable,questionable,2026-12-08T02:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Morgan Moses,Questionable,questionable,2026-12-07T23:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Reggie Gilliam,Questionable,questionable,2026-12-07T23:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Rhamondre Stevenson,Active,active,2026-12-07T00:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Romeo Doubs,Active,active,2026-12-07T03:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Tommy DeVito,Active,active,2026-12-07T01:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,17,New England Patriots,,TreVeyon Henderson,Injured Reserve,Injured Reserve,2026-12-02T18:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Walter Rouse,Active,active,2026-12-03T03:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,17,New England Patriots,,Will Campbell,Active,active,2026-12-06T20:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,18,New Orleans Saints,,Alvin Kamara,Active,active,2026-11-30T04:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,18,New Orleans Saints,,Alvin Kamara,Active,active,2026-12-08T02:55Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Asim Richards,Active,active,2026-12-07T16:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Audric Estime,Active,active,2026-12-07T01:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Barion Brown,Doubtful,doubtful,2026-12-07T20:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -658,26 +662,27 @@ nfl,18,New Orleans Saints,,Devaughn Vele,Active,active,2026-12-06T23:20Z,https:/
 nfl,18,New Orleans Saints,,Jaylan Ford,Active,active,2026-12-07T16:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Jordyn Tyson,Active,active,2026-12-07T00:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Juwan Johnson,Active,active,2026-12-07T00:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,18,New Orleans Saints,,Martin Emerson Jr.,Out,out,2026-12-06T17:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,18,New Orleans Saints,,Martin Emerson Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Mike Reid,Active,active,2026-11-29T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Nathan Shepherd,Active,active,2026-12-07T16:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Noah Fant,Active,active,2026-12-06T23:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Pete Werner,Active,active,2026-11-28T00:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,18,New Orleans Saints,,Quincy Riley,Out,out,2026-12-06T17:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,18,New Orleans Saints,,Quincy Riley,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Spencer Rattler,Active,active,2026-12-07T01:37Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Taliese Fuaga,Active,active,2026-12-05T02:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Travis Etienne Jr.,Active,active,2026-12-07T01:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Tyler Shough,Out,out,2026-12-07T16:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,18,New Orleans Saints,,Zach Wilson,Active,active,2026-12-06T17:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,19,New York Giants,,Abdul Carter,Out,out,2026-12-07T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,19,New York Giants,,Cam Skattebo,Out,out,2026-12-07T20:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,19,New York Giants,,Abdul Carter,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,19,New York Giants,,Cam Skattebo,Questionable,questionable,2026-12-07T20:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Colton Hood,Questionable,questionable,2026-12-06T20:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,DJ Reader,Active,active,2026-12-03T21:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Darnell Mooney,Active,active,2026-12-06T23:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Deonte Banks,Active,active,2026-12-06T17:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,19,New York Giants,,Dominic Zvada,Active,active,2026-12-08T02:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Dru Phillips,Active,active,2026-12-06T20:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Elijah Campbell,Active,active,2026-12-05T02:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,19,New York Giants,,Francis Mauigoa,Out,out,2026-12-07T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,19,New York Giants,,Francis Mauigoa,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Isaiah Likely,Active,active,2026-12-06T22:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,J.C. Davis,Active,active,2026-12-07T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,J.J. McCarthy,Active,active,2026-12-06T22:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -689,19 +694,18 @@ nfl,19,New York Giants,,Korie Black,Injured Reserve,Injured Reserve,2026-12-06T0
 nfl,19,New York Giants,,Malachi Fields,Active,active,2026-12-07T16:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Malik Nabers,Active,active,2026-12-07T22:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Shelby Harris,Active,active,2026-12-03T03:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,19,New York Giants,,Tavierre Thomas,Out,out,2026-12-07T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,19,New York Giants,,Tavierre Thomas,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Theo Johnson,Active,active,2026-12-07T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Tyler Nubin,Active,active,2026-12-03T03:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,19,New York Giants,,Tyrone Tracy Jr.,Injured Reserve,Injured Reserve,2026-12-07T21:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,19,New York Giants,,Von Miller,Active,active,2026-12-03T01:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Adonai Mitchell,Active,active,2026-11-29T23:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Andrew Beck,Active,active,2026-12-01T02:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Anez Cooper,Injured Reserve,Injured Reserve,2026-12-08T01:24Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Braelon Allen,Active,active,2026-11-29T23:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Brandon Stephens,Active,active,2026-12-01T19:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Breece Hall,Active,active,2026-11-29T23:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,20,New York Jets,,David Bailey,Questionable,questionable,2026-12-01T00:14Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,20,New York Jets,,David Onyemata,Injured Reserve,Injured Reserve,2026-11-29T00:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,20,New York Jets,,David Bailey,Questionable,questionable,2026-12-08T19:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,20,New York Jets,,David Onyemata,Active,active,2026-12-08T19:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Dylan Parham,Active,active,2026-11-27T20:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Garrett Wilson,Active,active,2026-11-29T22:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Geno Smith,Active,active,2026-12-07T19:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -716,7 +720,7 @@ nfl,20,New York Jets,,Joseph Ossai,Active,active,2026-11-27T20:25Z,https://site.
 nfl,20,New York Jets,,Kenyon Sadiq,Active,active,2026-11-30T05:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Mason Taylor,Active,active,2026-11-30T05:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Minkah Fitzpatrick,Active,active,2026-12-01T19:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,20,New York Jets,,Omar Cooper Jr.,Out,out,2026-12-01T12:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,20,New York Jets,,Omar Cooper Jr.,Questionable,questionable,2026-12-08T17:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,T'Vondre Sweat,Active,active,2026-11-29T01:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,20,New York Jets,,Trevin Wallace,Active,active,2026-11-30T16:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,A.J. Epenesa,Active,active,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -724,7 +728,7 @@ nfl,21,Philadelphia Eagles,,Ajani Cornelius,Active,active,2026-12-07T16:44Z,http
 nfl,21,Philadelphia Eagles,,Arnold Ebiketie,Active,active,2026-12-05T02:25Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Cole Payton,Active,active,2026-12-06T19:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Cooper DeJean,Active,active,2026-12-05T01:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,21,Philadelphia Eagles,,Dallas Goedert,Out,out,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,21,Philadelphia Eagles,,Dallas Goedert,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Darius Cooper,Active,active,2026-12-07T03:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,DeVonta Smith,Active,active,2026-12-07T01:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Drew Kendall,Active,active,2026-12-04T22:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -734,9 +738,9 @@ nfl,21,Philadelphia Eagles,,Jake Elliott,Active,active,2026-12-08T01:40Z,https:/
 nfl,21,Philadelphia Eagles,,Jalen Hurts,Injured Reserve,Injured Reserve,2026-12-07T22:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Jeremiah Trotter Jr.,Questionable,questionable,2026-12-06T22:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Joe Milton III,Active,active,2026-12-07T02:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,21,Philadelphia Eagles,,Jonathan Jones,Out,out,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,21,Philadelphia Eagles,,Jonathan Jones,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Makai Lemon,Active,active,2026-12-07T03:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,21,Philadelphia Eagles,,Marcus Epps,Out,out,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,21,Philadelphia Eagles,,Marcus Epps,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Markel Bell,Active,active,2026-12-04T22:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Michael Carter II,Active,active,2026-12-03T22:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Riq Woolen,Questionable,questionable,2026-12-07T23:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -745,38 +749,37 @@ nfl,21,Philadelphia Eagles,,Smael Mondon Jr.,Active,active,2026-12-04T22:02Z,htt
 nfl,21,Philadelphia Eagles,,Tank Bigsby,Injured Reserve,Injured Reserve,2026-12-05T21:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,21,Philadelphia Eagles,,Will Shipley,Active,active,2026-12-07T17:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Alex Highsmith,Active,active,2026-12-03T01:41Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,Brandin Echols,Out,out,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Brandin Echols,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Chris Boswell,Active,active,2026-12-08T01:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Cole Holcomb,Active,active,2026-12-03T03:08Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,DK Metcalf,Active,active,2026-12-07T04:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Darnell Washington,Active,active,2026-12-08T03:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,DeShon Elliott,Injured Reserve,Injured Reserve,2026-12-03T19:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Derrick Harmon,Injured Reserve,Injured Reserve,2026-12-01T17:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Drew Allar,Active,active,2026-12-07T00:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Eli Heidenreich,Active,active,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Esezi Otomewo,Active,active,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,Gabriel Rubio,Active,active,2026-11-30T16:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Gennings Dunker,Active,active,2026-12-05T20:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Germie Bernard,Active,active,2026-12-07T17:05Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,Jack Sawyer,Out,out,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,Jalen Ramsey,Active,active,2026-11-29T18:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Jack Sawyer,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Jaylen Warren,Active,active,2026-12-07T04:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Kaden Wetjen,Active,active,2026-12-07T16:44Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Lew Nichols,Active,active,2026-12-08T03:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Mason Rudolph,Active,active,2026-12-07T04:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Max Hurleman,Active,active,2026-12-08T03:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Michael Pittman Jr.,Active,active,2026-12-07T00:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Pat Freiermuth,Active,active,2026-12-07T05:18Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,Payton Wilson,Active,active,2026-11-29T19:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Rico Dowdle,Questionable,questionable,2026-12-07T20:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Riley Nowakowski,Active,active,2026-12-01T17:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,23,Pittsburgh Steelers,,Roman Wilson,Active,active,2026-12-08T03:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,23,Pittsburgh Steelers,,Sean Murphy-Bunting,Active,active,2026-11-30T16:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,23,Pittsburgh Steelers,,T.J. Watt,Active,active,2026-11-29T18:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Brock Purdy,Active,active,2026-12-06T21:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,C.J. West,Out,out,2026-12-08T01:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Christian McCaffrey,Active,active,2026-12-06T21:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,De'Zhaun Stribling,Injured Reserve,Injured Reserve,2026-12-02T19:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,DeForest Buckner,Active,active,2026-12-06T17:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,25,San Francisco 49ers,,Deebo Samuel Sr.,Out,out,2026-12-07T23:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,25,San Francisco 49ers,,Demarcus Robinson,Active,active,2026-12-02T02:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,25,San Francisco 49ers,,Dominick Puni,Out,out,2026-12-06T17:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,25,San Francisco 49ers,,Deebo Samuel Sr.,Questionable,questionable,2026-12-07T23:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,25,San Francisco 49ers,,Dominick Puni,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Dre Greenlaw,Active,active,2026-12-05T01:29Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Eddy Pineiro,Active,active,2026-12-08T01:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Ephesians Prysock,Active,active,2026-12-07T16:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -784,42 +787,43 @@ nfl,25,San Francisco 49ers,,George Kittle,Active,active,2026-12-06T22:34Z,https:
 nfl,25,San Francisco 49ers,,Jacob Cowing,Active,active,2026-12-02T03:06Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Ji'Ayir Brown,Active,active,2026-12-05T01:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Jordan Watkins,Active,active,2026-12-07T01:56Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,25,San Francisco 49ers,,Kaelon Black,Active,active,2026-12-08T03:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Keenan Allen,Active,active,2026-12-06T22:27Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Khalid Kareem,Active,active,2026-12-07T16:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Kurtis Rourke,Active,active,2026-12-07T16:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Luke Farrell,Active,active,2026-12-06T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Mac Jones,Active,active,2026-12-06T16:43Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,25,San Francisco 49ers,,Malik Mustapha,Out,out,2026-12-08T00:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,25,San Francisco 49ers,,Malik Mustapha,Injured Reserve,Injured Reserve,2026-12-08T00:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Mike Evans,Active,active,2026-12-06T22:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Renardo Green,Active,active,2026-12-05T01:46Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Siran Neal,Active,active,2026-12-05T02:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,25,San Francisco 49ers,,Upton Stout,Active,active,2026-12-04T22:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,AJ Barner,Active,active,2026-11-30T05:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Abraham Lucas,Out,out,2026-12-07T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Anthony Bradford,Out,out,2026-12-07T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,AJ Barner,Active,active,2026-12-08T05:34Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Abraham Lucas,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Anthony Bradford,Out,out,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Brady Russell,Active,active,2026-12-02T15:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Chase Lundt,Out,out,2026-12-07T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Chase Lundt,Active,active,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Chris Stoll,Injured Reserve,Injured Reserve,2026-12-03T20:22Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Cooper Kupp,Active,active,2026-12-05T22:04Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,DeMarcus Lawrence,Active,active,2026-12-06T00:59Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Drew Lock,Injured Reserve,Injured Reserve,2026-12-04T19:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Emanuel Wilson,Active,active,2026-12-07T15:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Emanuel Wilson,Active,active,2026-12-08T05:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Ernest Jones IV,Active,active,2026-12-06T00:57Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Jadarian Price,Out,out,2026-12-07T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Jalen Milroe,Active,active,2026-12-01T22:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Jarran Reed,Out,out,2026-12-07T23:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Jason Myers,Active,active,2026-12-01T02:00Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Jadarian Price,Out,out,2026-12-08T12:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Jarran Reed,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Jason Myers,Active,active,2026-12-08T04:58Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Jaxon Smith-Njigba,Active,active,2026-12-08T04:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Josh Jobe,Active,active,2026-12-02T03:16Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Leonard Williams,Active,active,2026-12-05T21:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Nick Mullens,Out,out,2026-12-08T00:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Nick Mullens,Active,active,2026-12-08T00:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Quenton Nelson,Active,active,2026-12-05T02:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Rashid Shaheed,Active,active,2026-11-30T05:30Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Rylie Mills,Active,active,2026-12-05T00:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,26,Seattle Seahawks,,Sam Darnold,Active,active,2026-11-30T23:11Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Sam Darnold,Active,active,2026-12-08T05:23Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Tory Horton,Active,active,2026-12-05T15:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Uchenna Nwosu,Active,active,2026-12-06T01:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,26,Seattle Seahawks,,Velus Jones Jr.,Active,active,2026-12-03T00:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,27,Tampa Bay Buccaneers,,Antoine Winfield Jr.,Out,out,2026-12-07T16:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,26,Seattle Seahawks,,Zach Charbonnet,Active,active,2026-12-08T04:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,27,Tampa Bay Buccaneers,,Antoine Winfield Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,27,Tampa Bay Buccaneers,,Baker Mayfield,Active,active,2026-12-06T23:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,27,Tampa Bay Buccaneers,,Bauer Sharp,Active,active,2026-12-02T02:03Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,27,Tampa Bay Buccaneers,,Billy Schrauth,Active,active,2026-12-07T16:47Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -844,33 +848,33 @@ nfl,27,Tampa Bay Buccaneers,,SirVocea Dennis,Active,active,2026-12-04T01:12Z,htt
 nfl,27,Tampa Bay Buccaneers,,Ted Hurst III,Active,active,2026-12-07T16:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,27,Tampa Bay Buccaneers,,Tez Johnson,Active,active,2026-12-02T01:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,27,Tampa Bay Buccaneers,,Tykee Smith,Active,active,2026-12-02T03:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Alontae Taylor,Out,out,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Alontae Taylor,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Anthony Hill Jr.,Active,active,2026-12-02T03:14Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Brandon Crenshaw-Dickson,Active,active,2026-11-30T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Calvin Ridley,Active,active,2026-12-04T20:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Calvin Ridley,Active,active,2026-12-08T02:35Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Cam Ward,Active,active,2026-12-06T22:21Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Carnell Tate,Active,active,2026-12-06T22:12Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Chandler Zavala,Out,out,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Chandler Zavala,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Chimere Dike,Injured Reserve,Injured Reserve,2026-12-05T21:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Cor'Dale Flott,Active,active,2026-12-03T00:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Corey Thornton,Active,active,2026-11-30T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Dan Moore Jr.,Out,out,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Daniel Bellinger,Active,active,2026-12-01T04:54Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Dan Moore Jr.,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Daniel Bellinger,Active,active,2026-12-08T02:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Elic Ayomanor,Active,active,2026-12-06T23:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Fernando Carmona,Active,active,2026-12-06T01:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Gunnar Helm,Active,active,2026-12-08T02:26Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Jackson Slater,Injured Reserve,Injured Reserve,2026-12-05T02:15Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Jacob Martin,Active,active,2026-12-02T03:42Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Jaylon Jones,Active,active,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Joey Slye,Active,active,2026-12-08T01:31Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,John Franklin-Myers,Out,out,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Nazir Stackhouse,Active,active,2026-11-30T16:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,John Franklin-Myers,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Nicholas Singleton,Active,active,2026-12-08T02:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Tatum Bethune,Active,active,2026-12-01T01:38Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,10,Tennessee Titans,,Terrell Burgess,Out,out,2026-12-07T16:48Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,10,Tennessee Titans,,Terrell Burgess,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Tony Pollard,Active,active,2026-12-06T22:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Truman Jones,Questionable,questionable,2026-12-06T18:40Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,10,Tennessee Titans,,Xavier Restrepo,Active,active,2026-12-06T22:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Ale Kaho,Injured Reserve,Injured Reserve,2026-12-06T02:02Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,28,Washington Commanders,,Amik Robertson,Out,out,2026-12-07T16:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,28,Washington Commanders,,Amik Robertson,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Andrew Wylie,Active,active,2026-12-03T21:33Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Antonio Williams,Out,out,2026-12-07T16:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Athan Kaliakmanis,Active,active,2026-12-06T16:53Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
@@ -878,16 +882,16 @@ nfl,28,Washington Commanders,,Austin Ekeler,Active,active,2026-12-07T04:19Z,http
 nfl,28,Washington Commanders,,Ben Sinnott,Active,active,2026-12-02T02:51Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Chig Okonkwo,Active,active,2026-12-06T22:01Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Drew Stevens,Active,active,2026-12-08T01:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,28,Washington Commanders,,Dyami Brown,Active,active,2026-12-05T21:28Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,28,Washington Commanders,,Dyami Brown,Active,active,2026-12-08T02:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Esa Pole,Active,active,2026-12-07T16:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Jacory Croskey-Merritt,Active,active,2026-12-06T21:45Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Jayden Daniels,Questionable,questionable,2026-12-07T20:07Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,28,Washington Commanders,,Jeremy Reaves,Active,active,2026-12-01T17:19Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Lucas Patrick,Active,active,2026-12-06T17:20Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
-nfl,28,Washington Commanders,,Luke McCaffrey,Out,out,2026-12-07T16:49Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,28,Washington Commanders,,Luke McCaffrey,Questionable,questionable,2026-12-08T12:17Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Marcus Mariota,Active,active,2026-12-06T21:39Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Nick Cross,Active,active,2026-12-01T17:36Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Odafe Oweh,Active,active,2026-12-03T21:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+nfl,28,Washington Commanders,,Rachaad White,Active,active,2026-12-08T02:13Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Robert Henry Jr.,Active,active,2026-12-06T16:52Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Sam Cosmi,Active,active,2026-12-03T21:32Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
 nfl,28,Washington Commanders,,Stefon Diggs,Active,active,2026-12-06T21:50Z,https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
