@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:08:41.429892+00:00",
+  "generated_at": "2026-12-13T03:26:52.093394+00:00",
   "grace_hours": 36,
   "sports": {
     "cfb": {
@@ -7,8 +7,8 @@
       "file": "data/cfb_projections.csv",
       "rows": 380,
       "status_counts": {
-        "FINAL": 378,
-        "SCHEDULED": 2
+        "FINAL": 379,
+        "SCHEDULED": 1
       },
       "issues": {
         "stale_scheduled_games": {
