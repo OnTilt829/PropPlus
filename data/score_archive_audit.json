@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:46:04.345797+00:00",
+  "generated_at": "2026-12-26T17:03:31.696087+00:00",
   "grace_hours": 36,
   "sports": {
     "cfb": {
@@ -24,8 +24,8 @@
       "file": "data/nfl_game_scores.csv",
       "rows": 180,
       "status_counts": {
-        "FINAL": 126,
-        "SCHEDULED": 54
+        "FINAL": 127,
+        "SCHEDULED": 53
       },
       "issues": {
         "duplicate_games": {
