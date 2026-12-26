@@ -1,8 +1,8 @@
 {
   "nba": {
     "state": "ok",
-    "records": 114,
-    "checked_at": "2026-12-25T18:43:04.814019+00:00",
+    "records": 111,
+    "checked_at": "2026-12-26T17:40:10.091293+00:00",
     "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
     "response_keys": [
       "injuries",
@@ -43,7 +43,7 @@
   "nfl": {
     "state": "ok",
     "records": 800,
-    "checked_at": "2026-12-25T18:43:04.814019+00:00",
+    "checked_at": "2026-12-26T17:40:10.091293+00:00",
     "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "response_keys": [
       "injuries",
@@ -83,7 +83,7 @@
   "cfb": {
     "state": "ok",
     "records": 3,
-    "checked_at": "2026-12-25T18:43:04.814019+00:00",
+    "checked_at": "2026-12-26T17:40:10.091293+00:00",
     "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries",
     "response_keys": [
       "injuries",
